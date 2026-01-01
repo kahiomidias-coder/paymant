@@ -1,0 +1,10 @@
+{
+  "name": "pixgo-checkout",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "axios": "^1.4.0"
+  }
+}
